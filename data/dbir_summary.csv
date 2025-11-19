@@ -1,0 +1,16 @@
+industry,attack_pattern,breach_count
+Finance,Phishing,230
+Finance,Ransomware,180
+Finance,Web Application,95
+Healthcare,Phishing,210
+Healthcare,Misuse,120
+Healthcare,Ransomware,160
+Retail,Phishing,150
+Retail,Malware,130
+Retail,Web Application,105
+Technology,Phishing,170
+Technology,Social Engineering,140
+Technology,Web Application,115
+Manufacturing,Ransomware,200
+Manufacturing,Phishing,160
+Manufacturing,Insider Misuse,90

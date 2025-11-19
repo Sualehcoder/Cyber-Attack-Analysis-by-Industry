@@ -1,0 +1,21 @@
+incident_id,industry,attack_pattern,loss_usd,records_compromised,attack_type
+KAG001,Finance,Phishing,125000,12000,Phishing
+KAG002,Finance,Ransomware,250000,8000,Ransomware
+KAG003,Finance,Web Application,175000,6000,Web Application
+KAG004,Healthcare,Phishing,98000,5000,Phishing
+KAG005,Healthcare,Ransomware,310000,22000,Ransomware
+KAG006,Healthcare,Misuse,45000,1200,Insider
+KAG007,Retail,Phishing,67000,4100,Phishing
+KAG008,Retail,Malware,140000,7500,Malware
+KAG009,Retail,Web Application,90000,3200,Web Application
+KAG010,Technology,Phishing,87000,2300,Phishing
+KAG011,Technology,Social Engineering,45000,900,Social Engineering
+KAG012,Technology,Web Application,130000,6400,Web Application
+KAG013,Manufacturing,Ransomware,400000,18500,Ransomware
+KAG014,Manufacturing,Phishing,55000,2700,Phishing
+KAG015,Manufacturing,Insider Misuse,35000,1200,Insider
+KAG016,Finance,Phishing,150000,10000,Phishing
+KAG017,Healthcare,Phishing,110000,6200,Phishing
+KAG018,Retail,Phishing,72000,3900,Phishing
+KAG019,Technology,Phishing,95000,3100,Phishing
+KAG020,Manufacturing,Ransomware,420000,21000,Ransomware

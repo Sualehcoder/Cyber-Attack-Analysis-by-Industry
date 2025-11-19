@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# VS Code / IDE metadata
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+
+# Local environment files
+.env
+.env.*
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+pip-wheel-metadata/
+
+# OS cruft
+Thumbs.db
+.DS_Store
+
+
